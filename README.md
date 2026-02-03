@@ -15,7 +15,7 @@ Most Documentation is here: [**ABET TOOLS MASTER DOCUMENT**](https://docs.google
 
 ## Organization of this document
 
-The documents are separated into the different sub-categories based on the sub-category they exist in. Else, they will be in the `./general/` folder.
+The documents are separated into the different sub-categories based on the sub-category they exist in. Else, they will be in the `./General/` folder.
 
 | File Type | Description| 
 |-----------|------------|
